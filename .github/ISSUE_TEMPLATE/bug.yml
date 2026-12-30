@@ -1,0 +1,74 @@
+name: Report a problem / Informar um problema
+description: Something is broken or crashes the game. / Algo não funciona ou fecha o jogo.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One problem per report, in English or Portuguese. Search first: it may already be here.
+        *Um problema por relato, em português ou inglês. Procure antes: ele já pode estar aqui.*
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: O que aconteceu e o que você esperava?
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      description: Como repetir, passo a passo
+      placeholder: |
+        1.
+        2.
+        3.
+    validations: {required: true}
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Assunto
+      options:
+        - "Crash / Travamento"
+        - "Performance / Desempenho"
+        - "Belts & inserters / Esteiras e insersores"
+        - "Power & fluids / Energia e fluidos"
+        - "Trains / Trens"
+        - "Robots & blueprints / Robôs e blueprints"
+        - "Combat & vehicles / Combate e veículos"
+        - "Circuits / Circuitos"
+        - "World & ores / Mundo e jazidas"
+        - "UI & text / Telas e textos"
+        - "Mod conflict / Conflito com outro mod"
+        - "Dedicated server / Servidor dedicado"
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes:
+      label: Fabrikar version
+      description: Versão do Fabrikar. In the game / no jogo, em Mods.
+      placeholder: "0.1.0"
+    validations: {required: true}
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      description: Onde aconteceu?
+      options:
+        - Singleplayer / Um jogador
+        - Open to LAN / Aberto para a LAN
+        - Dedicated server / Servidor dedicado
+    validations: {required: true}
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        Drag the file here: the newest one in `crash-reports`, or `logs/latest.log`. It will be public, so check it first.
+        Arraste o arquivo para cá: o mais novo de `crash-reports`, ou `logs/latest.log`. Ele fica público; confira antes.
+    validations: {required: true}
+  - type: textarea
+    id: more
+    attributes:
+      label: Pictures, videos and other mods
+      description: Imagens, vídeos e outros mods. Does it still happen with only Fabrikar and GeckoLib? / Ainda acontece só com Fabrikar e GeckoLib?
