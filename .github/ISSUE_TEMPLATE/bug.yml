@@ -1,12 +1,12 @@
 name: Report a problem / Informar um problema
-description: Something is broken or crashes the game. / Algo não funciona ou fecha o jogo.
+description: Something doesn't work, or the game crashes. / Algo não funciona, ou o jogo fecha sozinho.
 labels: [bug]
 body:
   - type: markdown
     attributes:
       value: |
-        One problem per report, in English or Portuguese. Search first: it may already be here.
-        *Um problema por relato, em português ou inglês. Procure antes: ele já pode estar aqui.*
+        You can write in English or Portuguese. Please search first in case someone already reported it, and open one report for each problem.
+        *Pode escrever em português ou inglês. Procure antes, porque alguém já pode ter relatado, e abra um relato para cada problema.*
   - type: textarea
     id: what
     attributes:
@@ -16,8 +16,8 @@ body:
   - type: textarea
     id: steps
     attributes:
-      label: Steps to make it happen again
-      description: Como repetir, passo a passo
+      label: How can we make it happen again?
+      description: Como a gente faz acontecer de novo? Conte passo a passo.
       placeholder: |
         1.
         2.
@@ -46,7 +46,7 @@ body:
     id: version
     attributes:
       label: Fabrikar version
-      description: Versão do Fabrikar. In the game / no jogo, em Mods.
+      description: Versão do Fabrikar. You can see it in the game's Mods menu. / Aparece no menu Mods do jogo.
       placeholder: "0.1.0"
     validations: {required: true}
   - type: dropdown
@@ -64,11 +64,11 @@ body:
     attributes:
       label: Log
       description: |
-        Drag the file here: the newest one in `crash-reports`, or `logs/latest.log`. It will be public, so check it first.
-        Arraste o arquivo para cá: o mais novo de `crash-reports`, ou `logs/latest.log`. Ele fica público; confira antes.
+        Drag the file here. If the game crashed, use the newest file in `crash-reports`, otherwise `logs/latest.log`. Anyone will be able to read it, so have a look first.
+        Arraste o arquivo para cá. Se o jogo fechou sozinho, use o mais novo de `crash-reports`; se não, o `logs/latest.log`. Qualquer pessoa vai poder ler, então dê uma olhada antes.
     validations: {required: true}
   - type: textarea
     id: more
     attributes:
       label: Pictures, videos and other mods
-      description: Imagens, vídeos e outros mods. Does it still happen with only Fabrikar and GeckoLib? / Ainda acontece só com Fabrikar e GeckoLib?
+      description: Imagens, vídeos e outros mods. If you can, try again with only Fabrikar and GeckoLib and tell us what happens. / Se puder, teste só com o Fabrikar e o GeckoLib e conte o que aconteceu.

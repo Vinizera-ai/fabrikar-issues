@@ -1,39 +1,41 @@
 <p align="center"><img src=".github/logo.png" alt="Fabrikar" width="600"></p>
 
-Problem reports for **Fabrikar**, a Minecraft mod about automated factories, from the first drill to the rocket. The mod's code is not in this repository.
+This is where we track problems in Fabrikar, a Minecraft mod about building automated factories. The mod's code lives in another repository, which is private.
 
 *[Em português](#em-português)*
 
 > [!NOTE]
-> Fabrikar is not out yet. The downloads and the Discord invite will be here on release day.
+> Fabrikar is not out yet. We will add the downloads and the Discord invite here on release day.
 
 ## Report a problem
 
-1. [Search the open and closed reports](../../issues?q=is%3Aissue). If yours is there, add a 👍 and any new detail.
-2. If it is new, [open a report](../../issues/new/choose). One problem per report, in English or Portuguese.
-3. Attach the log. Without it, we usually cannot find the cause.
+1. [Search the open and closed reports](../../issues?q=is%3Aissue) first. If someone already reported yours, leave a 👍 and add anything they missed.
+2. Otherwise, [open a new report](../../issues/new/choose). English and Portuguese are both fine. If you found two problems, please open two reports.
+3. Attach your log. We can rarely find the cause without one.
 
-**Where the log is:** in your game folder, use the newest file in `crash-reports`. If the game did not crash, use `logs/latest.log`. Reports here are public, and a log can show your computer's user name and the servers you joined. Check it before you attach it.
+You will find the log in your game folder. If the game crashed, take the newest file in `crash-reports`. If it didn't, take `logs/latest.log`. Everything posted here is public, and a log can show your computer's user name and the servers you joined, so have a look through it first.
 
-**Can it crash servers or duplicate items?** Do not post it here. Send it to the staff in private, on our Discord.
+If the problem can crash a server or duplicate items, please don't post it here. Tell the staff privately on our Discord.
 
 ## What happens next
 
-Confirmed problems stay open until they are fixed. A closed report marked as completed is fixed in the next version. Many reports come from our Discord, where a bot reads the log and brings them here.
+A report stays open until we fix the problem. When we close one as completed, the fix comes in the next version. Many of the reports here started on our Discord, where a bot reads the log and copies the report over once the staff confirms it.
 
 ## Em português
 
-Aqui ficam os problemas do **Fabrikar**, um mod de Minecraft sobre fábricas automáticas, da primeira mineradora ao foguete. O código do mod não está neste repositório.
+Aqui a gente acompanha os problemas do Fabrikar, um mod de Minecraft sobre montar fábricas automáticas. O código do mod fica em outro repositório, que é privado.
 
-O mod ainda não foi lançado. Os downloads e o convite do Discord entram aqui no dia do lançamento.
+O mod ainda não saiu. No dia do lançamento, colocamos aqui os downloads e o convite do Discord.
 
-1. [Procure entre os problemas abertos e fechados](../../issues?q=is%3Aissue). Se o seu já estiver lá, deixe um 👍 e o que souber a mais.
-2. Se for novo, [abra um relato](../../issues/new/choose). Um problema por relato, em português ou inglês.
-3. Anexe o log. Sem ele, quase nunca dá para achar a causa.
+1. Antes de tudo, [procure nos relatos abertos e fechados](../../issues?q=is%3Aissue). Se alguém já relatou o seu problema, deixe um 👍 e conte o que faltou dizer.
+2. Se não achar nada, [abra um relato](../../issues/new/choose). Pode ser em português ou em inglês. Se achou dois problemas, abra dois relatos.
+3. Anexe o log. Sem ele, é raro a gente conseguir achar a causa.
 
-**Onde fica o log:** na pasta do jogo, use o arquivo mais novo de `crash-reports`. Se o jogo não fechou sozinho, use `logs/latest.log`. Os relatos são públicos, e o log pode mostrar o nome de usuário do seu computador e os servidores em que você entrou. Confira antes de anexar.
+O log fica na pasta do jogo. Se o jogo fechou sozinho, pegue o arquivo mais novo de `crash-reports`. Se não fechou, pegue o `logs/latest.log`. Tudo o que é postado aqui fica público, e o log pode mostrar o nome de usuário do seu computador e os servidores em que você entrou, então dê uma olhada nele antes.
 
-**Derruba servidores ou duplica itens?** Não publique aqui. Mande para a equipe em privado, no nosso Discord.
+Se o problema derruba servidores ou duplica itens, não poste aqui. Avise a equipe em particular, no nosso Discord.
+
+Um relato fica aberto até a gente corrigir o problema. Quando ele é fechado como concluído, a correção vem na próxima versão.
 
 ---
 
